@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:layout_margin="12dp"
+    android:orientation="horizontal">
+
+    <!-- ФОТО -->
+
+    <ImageView
+        android:id="@+id/cartImage"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:scaleType="centerCrop"/>
+
+    <!-- ПРАВАЯ ЧАСТЬ -->
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="14dp">
+
+        <!-- СТРОКА: НАЗВАНИЕ + КРЕСТИК -->
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/cartTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@id/deleteButton"
+                android:text="Кардиган из хлопка"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+            <ImageView
+                android:id="@+id/deleteButton"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/cross"
+                app:tint="#9E9E9E"
+                android:scaleType="centerInside"/>
+
+        </RelativeLayout>
+
+        <!-- ЦВЕТ / РАЗМЕР -->
+
+        <TextView
+            android:id="@+id/productOptions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Лавандовый  •  XXL"
+            android:textColor="#888888"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"/>
+
+        <!-- НИЖНЯЯ СТРОКА -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- ЦЕНА -->
+
+            <TextView
+                android:id="@+id/cartPrice"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="14 999 ₽"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <!-- СЧЕТЧИК -->
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/btnMinus"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/minus"
+                    android:background="@drawable/bg_counter_button"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    app:tint="@null"/>
+
+                <TextView
+                    android:id="@+id/countText"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:gravity="center"
+                    android:text="1"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <ImageButton
+                    android:id="@+id/btnPlus"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/add"
+                    android:background="@drawable/bg_counter_button"
+                    android:scaleType="centerInside"
+                    android:padding="8dp"
+                    app:tint="@null"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
